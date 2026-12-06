@@ -52,12 +52,12 @@
 ## 说明
 
 - `privacy.html`、`contact.html`、`terms.html`、`site.css` 是配套的静态页面。
-- 内容与卡面来自 [100bcards.com](https://aybr1.github.io/100bcards/)（shenhuxiaode）。
+- 内容与卡面来自 [100bcards.com](https://100bcards.com/)（Shenhu Xiaode）。
 
 ## 许可证
 
 - 本仓库的代码（页面、脚本、构建与修改部分）以 [MIT License](LICENSE) 开源，可自由使用、修改、分发。
-- 游戏内容与卡面素材（人物资料、文案、图像）来自 aybr1.github.io/100bcards（aybr1），版权归原作者所有，**不在 MIT 许可范围内**，本项目仅作个人学习与非商业展示用途。
+- 游戏内容与卡面素材（人物资料、文案、图像）来自 100bcards.com（Shenhu Xiaode），版权归原作者所有，**不在 MIT 许可范围内**，本项目仅作个人学习与非商业展示用途。
 
 ## 免责声明
 

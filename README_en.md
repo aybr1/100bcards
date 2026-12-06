@@ -50,12 +50,12 @@ A single `index.html` holds all of the HTML, CSS and JavaScript: fonts are inlin
 ## Notes
 
 - `privacy.html`, `contact.html`, `terms.html` and `site.css` are the companion static pages.
-- Content and artwork from [100bcards.com] (shenhuxiaode).
+- Content and artwork from [100bcards.com](https://100bcards.com/) (Shenhu Xiaode).
 
 ## License
 
 - The code in this repository (pages, scripts, build and modifications) is released under the [MIT License](LICENSE) — free to use, modify and redistribute.
-- The game content and card artwork (profiles, copy, images) come from aybr1.github.io/100bcards (aybr1) and remain the property of the original author. They are **not** covered by the MIT license; this project is a personal, non-commercial showcase.
+- The game content and card artwork (profiles, copy, images) come from 100bcards.com (Shenhu Xiaode) and remain the property of the original author. They are **not** covered by the MIT license; this project is a personal, non-commercial showcase.
 
 ## Disclaimer
 
