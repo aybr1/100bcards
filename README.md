@@ -52,7 +52,7 @@
 ## 说明
 
 - `privacy.html`、`contact.html`、`terms.html`、`site.css` 是配套的静态页面。
-- 内容与卡面来自 [aybr1.github.io/100bcards](https://aybr1.github.io/100bcards/)（aybr1）。
+- 内容与卡面来自 [100bcards.com](https://aybr1.github.io/100bcards/)（shenhuxiaode）。
 
 ## 许可证
 
