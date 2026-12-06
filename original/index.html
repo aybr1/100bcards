@@ -12921,13 +12921,8 @@ function readGoldClaimLevel(m){
   return Number.isSafeInteger(m.goldClaims)&&m.goldClaims>=0?m.goldClaims*10:0;
 }
 function goldNeed(m){
-  const last=m.goldClaimLevel??0;
-  // Milestones are anchored at the start of each band. Old claims remain valid.
-  if(last<10)return 10;
-  if(last<100)return Math.min(100,20*(Math.floor(last/20)+1));
-  if(last<250)return Math.min(250,100+30*(Math.floor((last-100)/30)+1));
-  if(last<500)return Math.min(500,250+50*(Math.floor((last-250)/50)+1));
-  return 500+100*(Math.floor((last-500)/100)+1);
+  // Each claim moves the next free gold pack exactly ten levels ahead.
+  return (m.goldClaimLevel??0)+10;
 }
 const goldTaken=m=>save.level.lv<goldNeed(m);
 // five basic packs, taken again five minutes after each claim
@@ -13085,6 +13080,18 @@ function syncCurrentPack(){
   renderTray();
 }
 let swapping=false;
+// Turn mouse-wheel input into horizontal tray scrolling while the tray can move.
+tray.addEventListener('wheel',event=>{
+  const max=tray.scrollWidth-tray.clientWidth;
+  if(max<=0)return;
+  const unit=event.deltaMode===1?16:event.deltaMode===2?tray.clientWidth:1;
+  const delta=(Math.abs(event.deltaY)>Math.abs(event.deltaX)?event.deltaY:event.deltaX)*unit;
+  if(!delta)return;
+  const next=Math.max(0,Math.min(max,tray.scrollLeft+delta));
+  if(next===tray.scrollLeft)return;
+  event.preventDefault();
+  tray.scrollLeft=next;
+},{passive:false});
 tray.addEventListener('click',event=>{
   const item=event.target.closest('[data-pack]');
   if(!item||swapping||opening||grip||progress>0)return;

@@ -13047,6 +13047,18 @@ function syncCurrentPack(){
   renderTray();
 }
 let swapping=false;
+// Turn mouse-wheel input into horizontal tray scrolling while the tray can move.
+tray.addEventListener('wheel',event=>{
+  const max=tray.scrollWidth-tray.clientWidth;
+  if(max<=0)return;
+  const unit=event.deltaMode===1?16:event.deltaMode===2?tray.clientWidth:1;
+  const delta=(Math.abs(event.deltaY)>Math.abs(event.deltaX)?event.deltaY:event.deltaX)*unit;
+  if(!delta)return;
+  const next=Math.max(0,Math.min(max,tray.scrollLeft+delta));
+  if(next===tray.scrollLeft)return;
+  event.preventDefault();
+  tray.scrollLeft=next;
+},{passive:false});
 tray.addEventListener('click',event=>{
   const item=event.target.closest('[data-pack]');
   if(!item||swapping||opening||grip||progress>0)return;
