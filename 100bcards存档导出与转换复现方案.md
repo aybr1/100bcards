@@ -4,7 +4,7 @@
 
 本方案用于将浏览器中已有的 `100bcards.com` 游戏进度导出，并转换成 100bcards 项目“存档数据”功能可以导入的 JSON 文件。
 
-项目地址：[eric-thy/100bcards](https://github.com/eric-thy/100bcards)。
+项目地址：[aybr1/100bcards](https://github.com/aybr1/100bcards)。
 
 整体流程为：
 

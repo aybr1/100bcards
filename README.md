@@ -1,3 +1,5 @@
+本仓库fork自eric-thy/100bcards
+
 # 1 in 100 Billion · 1000亿分之一
 
 从地球历史上的所有人类中抽一张卡，看看这一次你会是谁。
@@ -8,9 +10,9 @@
 
 | 版本 | 在线地址 | 说明 |
 | --- | --- | --- |
-| 无限制版 | <https://eric-thy.github.io/100bcards/> | 市场把所有卡包摆在一起，随时领取、不限次数；礼物不限量 |
-| 原版 | <https://eric-thy.github.io/100bcards/original/> | 市场按时间轮换货架，礼物每日有上限 |
-| 连抽版 | <https://eric-thy.github.io/100bcards/multi/> | 首页可选单抽 / 连抽（最多十连，按卡包余量），底部开关可关掉连抽，回到无限制版玩法 |
+| 无限制版 | <https://aybr1.github.io/100bcards/> | 市场把所有卡包摆在一起，随时领取、不限次数；礼物不限量 |
+| 原版 | <https://aybr1.github.io/100bcards/original/> | 市场按时间轮换货架，礼物每日有上限 |
+| 连抽版 | <https://aybr1.github.io/100bcards/multi/> | 首页可选单抽 / 连抽（最多十连，按卡包余量），底部开关可关掉连抽，回到无限制版玩法 |
 
 ## 功能
 
@@ -24,7 +26,7 @@
 
 没有构建步骤，没有依赖，也没有任何网络请求。
 
-- 在线：<https://eric-thy.github.io/100bcards/>
+- 在线：<https://aybr1.github.io/100bcards/>
 - 本地：直接用浏览器打开 `index.html`（原版打开 `original/index.html`，连抽版打开 `multi/index.html`）
 
 进度、图鉴和语言选择保存在浏览器的 localStorage（键 `human-archive-pixel-2`）。清理浏览器数据会重置进度；想换设备继续玩，用下面的「存档数据」。
@@ -50,12 +52,12 @@
 ## 说明
 
 - `privacy.html`、`contact.html`、`terms.html`、`site.css` 是配套的静态页面。
-- 内容与卡面来自 [100bcards.com](https://100bcards.com/)（Shenhu Xiaode）。
+- 内容与卡面来自 [aybr1.github.io/100bcards](https://aybr1.github.io/100bcards/)（aybr1）。
 
 ## 许可证
 
 - 本仓库的代码（页面、脚本、构建与修改部分）以 [MIT License](LICENSE) 开源，可自由使用、修改、分发。
-- 游戏内容与卡面素材（人物资料、文案、图像）来自 100bcards.com（Shenhu Xiaode），版权归原作者所有，**不在 MIT 许可范围内**，本项目仅作个人学习与非商业展示用途。
+- 游戏内容与卡面素材（人物资料、文案、图像）来自 aybr1.github.io/100bcards（aybr1），版权归原作者所有，**不在 MIT 许可范围内**，本项目仅作个人学习与非商业展示用途。
 
 ## 免责声明
 

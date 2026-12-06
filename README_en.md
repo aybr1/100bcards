@@ -8,9 +8,9 @@ Draw one person from every human who ever lived — and see who you get.
 
 | Edition | Live | Notes |
 | --- | --- | --- |
-| Unlimited | <https://eric-thy.github.io/100bcards/> | every pack kind sits on the market shelf, claim any time with no limit; gifts unlimited |
-| Original | <https://eric-thy.github.io/100bcards/original/> | the market restocks on a timer, three gifts a day |
-| Multi-draw | <https://eric-thy.github.io/100bcards/multi/> | pick single or multi draws on the home screen (up to ten, capped by stock); a switch at the bottom turns multi-draw off |
+| Unlimited | <https://aybr1.github.io/100bcards/> | every pack kind sits on the market shelf, claim any time with no limit; gifts unlimited |
+| Original | <https://aybr1.github.io/100bcards/original/> | the market restocks on a timer, three gifts a day |
+| Multi-draw | <https://aybr1.github.io/100bcards/multi/> | pick single or multi draws on the home screen (up to ten, capped by stock); a switch at the bottom turns multi-draw off |
 
 ## Features
 
@@ -24,7 +24,7 @@ Draw one person from every human who ever lived — and see who you get.
 
 No build step, no dependencies, no network requests.
 
-- Online: <https://eric-thy.github.io/100bcards/>
+- Online: <https://aybr1.github.io/100bcards/>
 - Local: open `index.html` directly (`original/index.html` for the original edition, `multi/index.html` for the multi-draw edition)
 
 Progress, the collection and the language choice live in the browser's localStorage (key `human-archive-pixel-2`). Clearing browser data resets them; to move to another device, use Save data below.
@@ -50,12 +50,12 @@ A single `index.html` holds all of the HTML, CSS and JavaScript: fonts are inlin
 ## Notes
 
 - `privacy.html`, `contact.html`, `terms.html` and `site.css` are the companion static pages.
-- Content and artwork from [100bcards.com](https://100bcards.com/) (Shenhu Xiaode).
+- Content and artwork from [aybr1.github.io/100bcards](https://aybr1.github.io/100bcards/) (aybr1).
 
 ## License
 
 - The code in this repository (pages, scripts, build and modifications) is released under the [MIT License](LICENSE) — free to use, modify and redistribute.
-- The game content and card artwork (profiles, copy, images) come from 100bcards.com (Shenhu Xiaode) and remain the property of the original author. They are **not** covered by the MIT license; this project is a personal, non-commercial showcase.
+- The game content and card artwork (profiles, copy, images) come from aybr1.github.io/100bcards (aybr1) and remain the property of the original author. They are **not** covered by the MIT license; this project is a personal, non-commercial showcase.
 
 ## Disclaimer
 
