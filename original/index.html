@@ -12577,10 +12577,11 @@ function renderBinder(){
   let keys=binderFilter?save.keys.filter(key=>favored.has(key)):save.keys;
   if(binderTier!==null)keys=keys.filter(key=>keyTier(key)===binderTier);
   const acquisition=new Map(save.keys.map((key,index)=>[key,index]));
+  const rarityScores=binderSort==='rarity'?new Map(keys.map(key=>[key,loadCollectedPerson(key).score??0])):null;
   const fameScores=binderSort==='fame'?new Map(keys.map(key=>[key,loadCollectedPerson(key).attributes[3]?.score??0])):null;
   keys=keys.slice().sort((a,b)=>{
     const latest=(acquisition.get(b)??0)-(acquisition.get(a)??0);
-    if(binderSort==='rarity')return keyTier(b)-keyTier(a)||latest;
+    if(binderSort==='rarity')return (rarityScores.get(b)??0)-(rarityScores.get(a)??0)||latest;
     if(binderSort==='fame')return (fameScores.get(b)??0)-(fameScores.get(a)??0)||latest;
     return latest;
   });
