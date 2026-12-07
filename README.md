@@ -1,7 +1,10 @@
 本仓库fork自eric-thy/100bcards
+
 由于AI失误和本人疏于检查，导致commit history里有版本将原作者（Shenhu Xiaode）误换为本人。在此向Shenhu Xiaode和受此影响的所有人道歉
 
 # 1 in 100 Billion · 1000亿分之一
+
+## 未和谐的原始卡池
 
 从地球历史上的所有人类中抽一张卡，看看这一次你会是谁。
 
